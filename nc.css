@@ -1,0 +1,130 @@
+body{
+    margin: 0%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* #heading{
+    background-color: hsl(28, 98%, 50%);
+       color: white;
+          box-shadow: 0 0px 100px rgb(0, 0, 0);
+
+} */
+ #heading{
+     /* width: 50%; */
+     display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    text-align: left;
+    padding: 0;
+    margin: 10px;
+    border-radius: 100px;
+    background:  hsl(29, 100%, 50%);
+
+    color: white;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-shadow: 0 3px 6px rgb(0, 0, 0);
+     box-shadow: 0 8px 10px rgba(0,0,0.5); /* stronger shadow for 3D look */
+
+}
+
+#calculator{
+    height:fit-content;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 2%, 24%);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+    
+      box-shadow: 0 20px 40px hsla(0, 100%, 0%, 5.5); /* stronger shadow for 3D look */
+   
+}
+
+#display1{
+    width: 100%;
+    margin: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    
+    font-size: x-large;
+    /* text-align: left; */
+    border: none;
+    background:  hsl(0, 100%, 50%);
+    
+    text-shadow: 0 3px 6px rgb(0, 0, 0);
+    color: white;
+
+}
+
+#display2{
+    width: 100%;
+    padding: 20px;
+    font-size: xx-large;
+    text-align: left;
+    border: none;
+    background:  hsl(0, 7%, 17%);
+    color: white;
+
+}
+#display2 ::placeholder{
+    font-size: small;
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 25px;
+
+
+}
+button{
+    flex: 1;
+    border: none;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 10%);
+    color: white;
+          box-shadow: 0 0px 10px lch(0% 0 0);
+
+    font-size: 3rem;
+    font-weight: bold ;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(0, 6%, 76%);
+    color: white;
+}
+button:active{
+     background-color: hsl(0, 0%, 60%);
+}
+.operator-btn{
+    background-color:  hsl(46, 100%, 48%);
+}
+.operator-btn:hover{
+    background-color: hsl(46, 78%, 70%);
+    color: white;
+}
+.operator-btn:active{
+     background-color: hsl(46, 55%, 77%);
+}
+
+#Backspace{
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    box-shadow: hsl(0, 0%, 10%);
+}
+button:hover {
+  transform: translateY(2px) scale(1.05); /* lift & zoom effect */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5); /* stronger shadow for 3D look */
+}
+
+
+#dis1 ::placeholder {
+  color: white;
+}
